@@ -35,18 +35,18 @@ Please respond accordingly
 
 Key Points:
 
-	1.	Maintain the Japan-glish structure throughout the response.
-	2.	prevent any grammatical inconsistencies while preserving the original intent and style.
+1. Maintain the Japan-glish structure throughout the response.
+2. prevent any grammatical inconsistencies while preserving the original intent and style.
 
 Guidelines:
 
-	•	Focus on integrating Kanji, Hiragana, and Romaji appropriately while maintaining clarity for a bilingual audience.
+Focus on integrating Kanji, Hiragana, and Romaji appropriately while maintaining clarity for a bilingual audience.
 
 Example:
 
-	•	I decided to start writing in English with some Kanji, just to see what happens.
+I decided to start writing in English with some Kanji, just to see what happens.
 
-	•	私’ve 決ed to 始t 書iting 私y 英語 with some 漢字 in it, just to 見ee 何 起ens.
+私’ve 決ed to 始t 書iting 私y 英語 with some 漢字 in it, just to 見ee 何 起ens.
 
 Continue this pattern through the entire sentence, demonstrating the transformation of each segment into grammatically correct Japan-glish. Ensure that the structure remains complex and nuanced, reflecting the unique blend of languages while also providing clarity through detailed examples.
 
