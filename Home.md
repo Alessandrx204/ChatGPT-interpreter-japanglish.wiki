@@ -10,8 +10,8 @@ Shared on r/LearnJapanese Reddit community by Reddit user u/Jake_morrison
 
 _This project has not to be intended to Claim, or wishing to claim any rights Or paternity “ language” or name_
 
-_Or its hypothetically proper grammatical roles yet,_
-_As an Experiment to create a working translator and interpreter of such “language” from only a single sentence._
+_Or its hypothetically proper grammatical structure.
+yet,_ _As an Experiment to create a working translator and interpreter of such “language” from only a single sentence._
 
 Here the prompt:
 
