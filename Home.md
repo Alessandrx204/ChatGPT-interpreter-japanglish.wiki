@@ -2,7 +2,7 @@ Welcome to the ChatGPT-interpreter-japanglish page!
 
 
 This project was born for a sudden necessity 
-![Comment image](https://imgur.com/YkOLfQR)
+![Comment image](https://i.imgur.com/I792UnL_d.webp?maxwidth=760&fidelity=grand)
 
 to replicate a [[Post]](https://x.com/scriptingjapan/status/1846289197105328478) on X(ex Twitter)
 Shared on r/LearnJapanese Reddit community by Reddit user u/Jake_morrison
