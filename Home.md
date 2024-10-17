@@ -11,13 +11,16 @@ Shared on r/LearnJapanese Reddit community by Reddit user u/Jake_morrison
 _This project has not to be intended to Claim, or wishing to claim any rights Or paternity “ language” or name_
 
 _Or its hypothetically proper grammatical structure.
-yet,_ _As an Experiment to create a working translator and interpreter of such “language” from only a single sentence._
+yet,_ _As an Experiment to create a working translator and interpreter of such “language” from **only** a single sentence._
 
+**Expected behaviour:**
 
-![](https://i.imgur.com/IE8KLv7_d.webp?maxwidth=760&fidelity=grand)
+![](https://i.imgur.com/uFdSz2w_d.webp?maxwidth=760&fidelity=grand)
 Here the prompt:
 
+**Language selection**
 
+![](https://i.imgur.com/CTYT6EC_d.webp?maxwidth=760&fidelity=grand)
 ____
 
 
