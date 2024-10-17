@@ -16,11 +16,15 @@ yet,_ _As an Experiment to create a working translator and interpreter of such â
 **Expected behaviour:**
 
 ![](https://i.imgur.com/uFdSz2w_d.webp?maxwidth=760&fidelity=grand)
-Here the prompt:
+
 
 **Language selection**
 
 ![](https://i.imgur.com/CTYT6EC_d.webp?maxwidth=760&fidelity=grand)
+
+
+****Here the prompt:****
+
 ____
 
 
