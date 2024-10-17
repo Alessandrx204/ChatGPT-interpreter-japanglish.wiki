@@ -64,5 +64,5 @@ In Japanese
 
 ____
 
-
+The text is provided under GPL-2.0. You are free to do whatever you wish with the text or any derivatives, but you must link back to this repository
 
