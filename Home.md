@@ -6,6 +6,7 @@ This project was born for a sudden necessity
 
 to replicate a [[Post]](https://x.com/scriptingjapan/status/1846289197105328478) on X(ex Twitter)
 Shared on r/LearnJapanese Reddit community by Reddit user u/Jake_morrison
+[[Reddit post link](https://www.reddit.com/r/LearnJapanese/s/Qrm2idALtQ)]
 
 
 _This project has not to be intended to Claim, or wishing to claim any rights Or paternity “ language” or name_
